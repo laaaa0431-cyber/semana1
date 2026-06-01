@@ -1,0 +1,3 @@
+¿Qué relación encuentras entre el uso responsable de la información en internet, la participación ciudadana y la organización del trabajo técnico con herramientas como Git?
+
+Usar internet de forma responsable significa pensar antes de compartir cualquier contenido, ya que una información falsa puede causar daño a personas y comunidades. La participación ciudadana digital requiere que cada persona se informe bien y actúe con ética. Git como herramienta técnica nos enseña ese mismo principio de orden y responsabilidad, porque registra cada cambio que hacemos y nos obliga a ser conscientes de lo que modificamos. Las tres cosas están conectadas porque todas exigen compromiso, verificación y transparencia.
